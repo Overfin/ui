@@ -20,10 +20,9 @@ MIT, public, part of the Overfin project.
 - AI assistance is always disclosed: keep the README's "How it's made"
   section accurate, and end commits Claude contributed to with a
   `Co-Authored-By: Claude ...` trailer.
-- Nobody reviews your code after you: the maintainer gives directions and
-  uses the result, but doesn't read the code line by line. So check your
-  own work: `npm run check`, `npm test`, the demo screenshotted dark, light
-  and on a phone, and say plainly what you didn't check.
+- Nobody reviews your code after you, so check your own work:
+  `npm run check`, `npm test`, the demo screenshotted dark, light and on a
+  phone, and say plainly what you didn't check.
 
 ## Style
 - Svelte 5 runes, TypeScript, plain and readable.
