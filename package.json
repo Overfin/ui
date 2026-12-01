@@ -16,7 +16,8 @@
       "default": "./src/index.ts"
     },
     "./theme.css": "./src/theme.css",
-    "./admin.css": "./src/admin.css"
+    "./admin.css": "./src/admin.css",
+    "./theme-head.js": "./src/theme-head.js"
   },
   "files": [
     "src",

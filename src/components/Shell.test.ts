@@ -41,10 +41,12 @@ describe('Shell', () => {
     expect(signOut).toHaveBeenCalledTimes(1);
   });
 
-  it('has no menu, nor who, when given none', () => {
+  it('has no menu, nor who, nor Sign out, when given none; the theme switch still', () => {
     render(Shell, { name: 'P', children: html('<p></p>') });
     expect(document.querySelector('nav')).toBeNull();
-    expect(document.querySelector('.me')).toBeNull();
+    expect(document.querySelector('.who-name')).toBeNull();
+    expect(document.querySelectorAll('.me button')).toHaveLength(0);
+    expect(document.querySelector('.me input[role=switch]')).not.toBeNull();
   });
 
   it('shows its extra part, and takes the whole width when wide', () => {
@@ -58,16 +60,17 @@ describe('Shell', () => {
     expect(document.querySelectorAll('nav a').length).toBe(2);
   });
 
-  it('is walked by Tab: the menu, then Sign out, then the page', async () => {
+  it('is walked by Tab: the menu, then the theme switch and Sign out, then the page', async () => {
     render(Shell, { name: 'P', nav, active: '#home', signOut: () => {}, children: html('<button id="in-page">In the page</button>') });
     document.body.tabIndex = -1;
     document.body.focus();
     const order: string[] = [];
-    for (let i = 0; i < 6; i++) {
+    for (let i = 0; i < 7; i++) {
       await userEvent.tab();
-      order.push(document.activeElement?.textContent?.trim() ?? '');
+      const el = document.activeElement;
+      order.push(el?.getAttribute('aria-label') || (el?.textContent?.trim() ?? ''));
     }
-    expect(order).toEqual(['Skip to the page', 'Home', 'Services', 'Settings', 'Sign out', 'In the page']);
+    expect(order).toEqual(['Skip to the page', 'Home', 'Services', 'Settings', 'Dark mode', 'Sign out', 'In the page']);
   });
 
   it('skips the menu to the page, the address unchanged', async () => {

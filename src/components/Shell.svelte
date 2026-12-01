@@ -4,6 +4,7 @@
   import type { Snippet } from 'svelte';
   import { word } from '../lib/labels.svelte';
   import type { NavGroup } from '../lib/nav';
+  import ThemeSwitch from './ThemeSwitch.svelte';
 
   let {
     name,
@@ -91,12 +92,13 @@
       </nav>
     {/if}
     {#if extra}<div class="sidebar-extra">{@render extra()}</div>{/if}
-    {#if who || signOut}
-      <div class="me">
-        {#if who}<span class="who-name">{who}</span>{/if}
+    <div class="me">
+      {#if who}<span class="who-name">{who}</span>{/if}
+      <div class="me-actions">
+        <ThemeSwitch />
         {#if signOut}<button class="ghost small" type="button" onclick={signOut}>{word('signOut')}</button>{/if}
       </div>
-    {/if}
+    </div>
   </aside>
   <main class:wide id="page" tabindex="-1" bind:this={page}>{@render children()}</main>
 </div>

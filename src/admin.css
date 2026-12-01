@@ -68,6 +68,10 @@ main:focus { outline: none; }
 .sidebar-extra + .me { margin-top: 0; }
 .me { margin-top: auto; display: grid; gap: .5rem; padding: .8rem .6rem 0; border-top: 1px solid var(--border); }
 .me .who-name { font-size: .82rem; color: var(--muted); overflow-wrap: anywhere; }
+.me-actions { display: flex; align-items: center; justify-content: space-between; gap: .75rem; flex-wrap: wrap; }
+/* The theme switch: a sun, the switch (on: dark), a moon. */
+.theme-switch { display: inline-flex; align-items: center; gap: .4rem; color: var(--muted); cursor: pointer; }
+.theme-switch svg { width: 1.05rem; height: 1.05rem; flex: none; }
 
 main { padding: 2rem clamp(1rem, 3vw, 2.5rem) 4rem; max-width: 72rem; width: 100%; }
 main.wide { max-width: none; }
@@ -377,6 +381,8 @@ td.actions button + button { margin-inline-start: .35rem; }
 
 main.single { max-width: 40rem; margin: 0 auto; padding-top: 3rem; }
 main.single .brand { margin-bottom: 1.5rem; padding: 0; }
+/* The theme switch at the brand line's end. */
+main.single .brand .theme-switch { margin-inline-start: auto; }
 main.single .brand h1 { margin: 0; font-size: 1rem; }
 .wizard-foot { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; margin-top: 1rem; }
 .wizard-foot .status { flex: 1; min-width: 10rem; font-size: .88rem; color: var(--muted); }
