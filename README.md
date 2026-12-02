@@ -40,7 +40,7 @@ keyboard focus back to the button that opened them when they close.
 A panel installs a tagged version from GitHub (install scripts stay off):
 
 ```sh
-npm install --save-exact github:overfin/ui#v0.5.7
+npm install --save-exact github:overfin/ui#v0.5.8
 ```
 
 ```ts
