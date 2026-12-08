@@ -1,6 +1,6 @@
 # Security
 
-Overfin UI is part of Overfin's panels: the rules it follows (text from a
+Overfin UI is part of Overfin's panels and its site: the rules it follows (text from a
 server is only ever text, which Svelte escapes, never `{@html}`; no inline
 styles, so the panels' pages can forbid them; nothing loaded from or sent
 to a third party) are part of Overfin's, in its

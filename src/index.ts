@@ -1,5 +1,6 @@
 // The Overfin panels' kit: their look (theme.css, admin.css, imported by
-// each panel) and the components and helpers they share.
+// each panel) and the components and helpers they share; the site takes
+// some of them too.
 export { default as Shell } from './components/Shell.svelte';
 export type { NavGroup, NavItem } from './lib/nav';
 export { default as PageHead } from './components/PageHead.svelte';

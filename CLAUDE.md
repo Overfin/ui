@@ -1,7 +1,8 @@
 # Overfin UI
 
 The shared look and Svelte components of Overfin's panels: Overfin's
-control panel and setup, Overtide. Not the site (overfin-web).
+control panel and setup, Overtide. The site (overfin-web) takes some
+components too, with `theme.css` but not `admin.css`.
 MIT, public, part of the Overfin project.
 
 ## Non-negotiable
@@ -29,7 +30,7 @@ MIT, public, part of the Overfin project.
 - Styles live in `src/admin.css` (global, plain classes), values in
   `src/theme.css`; components carry no `<style>`.
 - The package ships its sources; each panel's Vite build compiles them.
-  Releases are git tags (`v0.1.0`), which the panels install.
+  Releases are git tags (`v0.5.8`), which the panels and the site install.
 
 ## Layout
 - `src/components`: the components

@@ -19,10 +19,13 @@ shares with the panels; components it uses carry their own look, from
   one at a time; arrow keys between them), `Progress` (how far something
   is), `Single` (a page without the sidebar: signing in, setting up),
   `HelpTip` (a circled "?" beside a title, saying what it is: opened by a
-  click, a tap or a key, never on hover).
+  click, a tap or a key, never on hover), `ThemeSwitch` (light or dark;
+  `Shell` and `Single` show it).
 - Helpers: `setLanguage` and `word` (the kit's own few words, in English
   and French), `ago`,
-  `day` and `when` (times as the panels show them).
+  `day` and `when` (times as the panels show them), `theme`, `setTheme`,
+  `themeKey` and the type `Theme` (the panel's theme, kept per address).
+- `theme-head.js`: sets the theme before the page is first drawn.
 
 Nothing is edited in place: a list shows its rows with Edit and Delete, and
 forms open in a `FormModal`; a new one too.
@@ -47,6 +50,15 @@ npm install --save-exact github:overfin/ui#v0.5.8
 // main.ts
 import '@overfin/ui/theme.css';
 import '@overfin/ui/admin.css';
+```
+
+The panel serves a copy of `@overfin/ui/theme-head.js` (in its `public/`,
+say) and loads it in its `<head>`, before its styles, as a plain script, not
+a module: it sets the theme (the choice kept, else the device's) before the
+page is first drawn.
+
+```html
+<script src="/theme-head.js"></script>
 ```
 
 ```svelte
