@@ -3,7 +3,7 @@
 The shared look and Svelte components of Overfin's panels: Overfin's
 control panel and setup, Overtide. The site (overfin-web) takes some
 components too, with `theme.css` but not `admin.css`.
-MIT, public, part of the Overfin project.
+AGPL-3.0-only, public, part of the Overfin project.
 
 ## Non-negotiable
 - Never copy or port code from other projects. Build from Svelte's docs.

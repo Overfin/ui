@@ -3,7 +3,7 @@
   "version": "0.5.8",
   "private": true,
   "description": "The look and the shared Svelte components of the Overfin apps",
-  "license": "MIT",
+  "license": "AGPL-3.0-only",
   "type": "module",
   "engines": {
     "node": ">=22"
